@@ -29,14 +29,14 @@ Building slides for a service by hand means looking up each metrical psalm, spli
 
 ## Tech Stack
 
-- **Backend:** Ruby on Rails 8 (API mode), Ruby 3.3.6, SQLite (dev/test), PostgreSQL (production), Puma
+- **Backend:** Ruby on Rails 8 (API mode), Ruby 3.3.14, SQLite (dev/test), PostgreSQL (production), Puma
 - **Frontend:** React, TypeScript, Vite, Tailwind CSS
 - **PDF/PNG Export:** Grover (Puppeteer)
 - **Deploy:** Docker (single container)
 
 ## Prerequisites
 
-- Ruby 3.3.6 (via rbenv or asdf)
+- Ruby 3.3.14 (via rbenv or asdf)
 - Node.js 22+ (via nvm)
 - pnpm 9
 - Bundler
