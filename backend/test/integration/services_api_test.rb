@@ -55,6 +55,16 @@ class ServicesApiTest < ActionDispatch::IntegrationTest
     assert ids.index(@service.id) < ids.index(older.id)
   end
 
+  test "lists services on the same date newest created first" do
+    @service.update!(created_at: 1.day.ago)
+    newer = users(:jay).services.create!(service_date: @service.service_date, label: "PM")
+
+    get "/api/services", headers: auth_headers
+
+    ids = response.parsed_body.map { |s| s["id"] }
+    assert ids.index(newer.id) < ids.index(@service.id)
+  end
+
   test "adds slides, reorders them and renders preview pages" do
     post "/api/services/#{@service.id}/slides", headers: auth_headers, as: :json,
       params: { slide: { slide_type: "welcome" } }

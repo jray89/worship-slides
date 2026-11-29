@@ -4,7 +4,7 @@ Church worship service slide management app — Rails API backend + React/Vite f
 
 ## Architecture
 
-- **Backend:** Rails API (`backend/`) — Ruby 3.3.6, Puma (3 threads default), SQLite
+- **Backend:** Rails API (`backend/`) — Ruby 3.3.14, Puma (3 threads default), SQLite
 - **Frontend:** React + Vite + Tailwind (`frontend/`) — TypeScript, port 5174
 - **PDF/PNG export:** Grover gem (Puppeteer wrapper) renders React components to PDF/PNG
 - **Deploy:** Single Dockerfile builds both, copies `frontend/dist/*` into `backend/public/`
