@@ -1,7 +1,7 @@
 module Api
   class ServicesController < BaseController
     def index
-      render json: current_user.services.order(service_date: :desc)
+      render json: current_user.services.order(service_date: :desc, created_at: :desc)
     end
 
     def show
